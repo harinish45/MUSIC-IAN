@@ -1,0 +1,26 @@
+{
+  "name": "music-ian",
+  "version": "1.0.0",
+  "description": "AI-Enhanced Music Analysis & Algorithmic Audio Synthesis Laboratory",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test tests/*.test.js",
+    "demo": "node --loader ts-node/esm src/demo.ts"
+  },
+  "keywords": [
+    "music-theory",
+    "algorithmic-composition",
+    "midi",
+    "audio-synthesis",
+    "markov-chains",
+    "acoustic-modeling"
+  ],
+  "author": "Harinish S V",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
