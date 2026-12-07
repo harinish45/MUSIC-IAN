@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/audio/synthengine.ts","./src/components/chordexplorer.tsx","./src/components/markovsequencer.tsx","./src/components/pianokeyboard.tsx","./src/components/stepsequencer.tsx","./src/components/synthcontrols.tsx","./src/components/threeaudiostage.tsx"],"version":"5.9.3"}

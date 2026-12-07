@@ -4,11 +4,14 @@
 
 **AI-Enhanced Music Theory Engine, Algorithmic Composition & Standard MIDI Synthesizer**
 
+[![Live Studio](https://img.shields.io/badge/Live_Studio-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://music-ian.vercel.app)
 [![Node.js](https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge&logo=node.js)](https://nodejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.4-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 [![Tests](https://img.shields.io/badge/Tests-100%25_Passing-brightgreen?style=for-the-badge)](tests/music.test.js)
 [![Architecture](https://img.shields.io/badge/MIDI-Type_0_SMF-blueviolet?style=for-the-badge)](src/midi.js)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
+
+**Live Web Audio + 3D Synthesis Studio:** [https://music-ian.vercel.app](https://music-ian.vercel.app)
 
 </div>
 
